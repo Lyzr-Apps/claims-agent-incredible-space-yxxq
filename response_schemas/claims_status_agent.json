@@ -1,0 +1,47 @@
+{
+  "agent_id": "69a01d8e73b2968d073613ab",
+  "agent_name": "Claims Status Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "description": "The response about claim status, denial explanations, or corrective actions"
+          },
+          "claim_info": {
+            "type": "object",
+            "properties": {
+              "claim_reference": { "type": "string" },
+              "patient_name": { "type": "string" },
+              "status": { "type": "string" },
+              "payer_name": { "type": "string" },
+              "denial_codes": { "type": "array", "items": { "type": "string" } },
+              "corrective_actions": { "type": "array", "items": { "type": "string" } },
+              "timeline_estimate": { "type": "string" },
+              "next_steps": { "type": "array", "items": { "type": "string" } }
+            },
+            "required": [
+              "claim_reference", "patient_name", "status", "payer_name",
+              "denial_codes", "corrective_actions", "timeline_estimate", "next_steps"
+            ],
+            "additionalProperties": false
+          },
+          "query_type": {
+            "type": "string",
+            "description": "Type of query being handled (status_lookup, denial_explanation, corrective_action, payer_info, general_guidance)"
+          }
+        },
+        "required": ["response", "claim_info", "query_type"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

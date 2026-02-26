@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "claim_submission_agent",
+      "type": "Agent",
+      "label": "Claim Submission Guide Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "claims_status_agent",
+      "type": "Agent",
+      "label": "Claims Status Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "claim_submission_agent"
+    },
+    {
+      "source": "claim_submission_agent",
+      "target": "claims_status_agent"
+    }
+  ]
+}

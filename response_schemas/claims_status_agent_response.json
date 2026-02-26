@@ -1,0 +1,56 @@
+{
+  "agent_name": "Claims Status Agent",
+  "agent_id": "69a01d8e73b2968d073613ab",
+  "description": "Helps users look up and understand the status of their submitted claims and provides denial code explanations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "claim_info": {
+      "claim_reference": "string",
+      "patient_name": "string",
+      "status": "string",
+      "payer_name": "string",
+      "denial_codes": [
+        "string"
+      ],
+      "corrective_actions": [
+        "string"
+      ],
+      "timeline_estimate": "string",
+      "next_steps": [
+        "string"
+      ]
+    },
+    "query_type": "string"
+  },
+  "example_response": {
+    "response": "sample string",
+    "claim_info": {
+      "claim_reference": "sample string",
+      "patient_name": "sample string",
+      "status": "sample string",
+      "payer_name": "sample string",
+      "denial_codes": [
+        "sample string"
+      ],
+      "corrective_actions": [
+        "sample string"
+      ],
+      "timeline_estimate": "sample string",
+      "next_steps": [
+        "sample string"
+      ]
+    },
+    "query_type": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "agent_name": "Claim Submission Guide Agent",
+  "agent_id": "69a01d8e73b2968d073613a9",
+  "description": "Conversationally guides healthcare providers through the complete claim submission process",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "claim_data": {
+      "patient_name": "string",
+      "date_of_birth": "string",
+      "member_id": "string",
+      "payer_name": "string",
+      "plan_type": "string",
+      "group_number": "string",
+      "diagnosis_codes": [
+        "string"
+      ],
+      "procedure_codes": [
+        "string"
+      ],
+      "provider_npi": "string",
+      "facility_name": "string",
+      "date_of_service": "string",
+      "total_charges": "string",
+      "claim_reference": "string",
+      "status": "string"
+    },
+    "current_step": "string",
+    "is_complete": "boolean"
+  },
+  "example_response": {
+    "response": "sample string",
+    "claim_data": {
+      "patient_name": "sample string",
+      "date_of_birth": "sample string",
+      "member_id": "sample string",
+      "payer_name": "sample string",
+      "plan_type": "sample string",
+      "group_number": "sample string",
+      "diagnosis_codes": [
+        "sample string"
+      ],
+      "procedure_codes": [
+        "sample string"
+      ],
+      "provider_npi": "sample string",
+      "facility_name": "sample string",
+      "date_of_service": "sample string",
+      "total_charges": "sample string",
+      "claim_reference": "sample string",
+      "status": "sample string"
+    },
+    "current_step": "sample string",
+    "is_complete": false
+  }
+}
